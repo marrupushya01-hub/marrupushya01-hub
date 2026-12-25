@@ -11,7 +11,7 @@
 
 ## About me
 
-I like seeing what happens between typing a command and getting a result. In Signal, that means turning a pasted cURL command into an editable request. In Friday, it means getting a local model to open the right app.
+I like seeing what happens between typing a command and getting a result.
 
 ```yaml
 based_in: Bhubaneswar, India
