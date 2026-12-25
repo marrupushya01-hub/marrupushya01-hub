@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252">
+<title>Pusya V Maru · Developer tools and local AI</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081628"/><stop offset="1" stop-color="#093c43"/></linearGradient>
+  <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.2" fill="#6cead9" opacity=".19"/></pattern>
+  <clipPath id="card"><rect width="1000" height="252" rx="20"/></clipPath>
+</defs>
+<style>
+  .pulse{stroke-dasharray:12 600;animation:move 6s linear infinite}
+  @keyframes move{to{stroke-dashoffset:-612}}
+  @media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="252" fill="url(#bg)"/>
+<rect x="480" width="520" height="252" fill="url(#dots)"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#286267" d="M545 52H625L687 114H780L853 41H1020"/><path class="pulse" style="animation-delay:-0.00s" stroke="#ffad68" d="M545 52H625L687 114H780L853 41H1020"/>
+<path stroke="#286267" d="M501 105H626L672 151H796L870 77H1012"/><path class="pulse" style="animation-delay:-0.83s" stroke="#5eead4" d="M501 105H626L672 151H796L870 77H1012"/>
+<path stroke="#286267" d="M540 197H607L633 171H713L790 248H1008"/><path class="pulse" style="animation-delay:-1.66s" stroke="#5eead4" d="M540 197H607L633 171H713L790 248H1008"/>
+<path stroke="#286267" d="M680 -8V36L737 93H771L870 -6"/><path class="pulse" style="animation-delay:-2.49s" stroke="#ffad68" d="M680 -8V36L737 93H771L870 -6"/>
+<path stroke="#286267" d="M900 263V208L944 164H1010"/><path class="pulse" style="animation-delay:-3.32s" stroke="#5eead4" d="M900 263V208L944 164H1010"/>
+<path stroke="#286267" d="M545 241H644L691 194H708L774 260"/><path class="pulse" style="animation-delay:-4.15s" stroke="#5eead4" d="M545 241H644L691 194H708L774 260"/>
+<path stroke="#286267" d="M881 107H1008"/><path class="pulse" style="animation-delay:-4.98s" stroke="#ffad68" d="M881 107H1008"/>
+<path stroke="#286267" d="M845 143H924L1010 57"/><path class="pulse" style="animation-delay:-5.81s" stroke="#5eead4" d="M845 143H924L1010 57"/>
+</g>
+<circle cx="545" cy="52" r="5" fill="#0c2635" stroke="#ffad68" stroke-width="3"/>
+<circle cx="501" cy="105" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<circle cx="540" cy="197" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<circle cx="545" cy="241" r="5" fill="#0c2635" stroke="#ffad68" stroke-width="3"/>
+<circle cx="881" cy="107" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<circle cx="845" cy="143" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<circle cx="853" cy="41" r="5" fill="#0c2635" stroke="#ffad68" stroke-width="3"/>
+<circle cx="626" cy="105" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<circle cx="944" cy="164" r="5" fill="#0c2635" stroke="#5eead4" stroke-width="3"/>
+<g transform="translate(735 129)">
+<rect x="-68" y="-68" width="136" height="136" rx="31" fill="#0d2f3b" stroke="#348783" stroke-width="2"/>
+<rect x="-56" y="-56" width="112" height="112" rx="22" fill="#081628" stroke="#56decb" stroke-width="2"/>
+<path d="M-20 -16L-37 0L-20 16M20 -16L37 0L20 16" stroke="#b3fff1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M8 -26L-8 26" stroke="#ffad68" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="50" y="69" fill="#5eead4" font-family="monospace" font-size="17" letter-spacing="3">KIIT / COMPUTER SCIENCE</text>
+<text x="46" y="146" font-size="64" font-weight="700" letter-spacing="-2" fill="#f5fbff">Pusya V Maru</text>
+<text x="50" y="198" font-size="25" fill="#b8d4df">Developer tools <tspan fill="#ffad68"> / </tspan> Local AI</text>
+</g></g></svg>
