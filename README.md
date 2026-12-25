@@ -17,7 +17,7 @@ I like seeing what happens between typing a command and getting a result. In Sig
 based_in: Bhubaneswar, India
 studying: Computer Science at KIIT
 learning: [data structures, algorithms, computer networks]
-away_from_keyboard: [anchoring campus events, running]
+afk core: [anchoring campus events, running]
 ```
 
 ## Tools I use
