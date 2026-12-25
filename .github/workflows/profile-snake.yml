@@ -1,0 +1,40 @@
+name: Profile contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "24 2 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-snake.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Animate the public contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#f97316&color_dots=#94a3b833,#99f6e4,#2dd4bf,#0d9488,#115e59
+      - name: Publish only the SVG on the profile-art branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          api="repos/$GITHUB_REPOSITORY"
+          if ! gh api "$api/git/ref/heads/profile-art" --silent; then
+            gh api -X POST "$api/git/refs" -f ref=refs/heads/profile-art -f sha="$GITHUB_SHA" --silent
+          fi
+          path="$api/contents/snake.svg"
+          old=$(gh api "$path?ref=profile-art" --jq .sha 2>/dev/null || true)
+          next=$(git hash-object dist/snake.svg)
+          if [ "$next" = "$old" ]; then exit 0; fi
+          args=()
+          if [ -n "$old" ]; then args+=(-f "sha=$old"); fi
+          base64 -w0 dist/snake.svg > "$RUNNER_TEMP/snake.b64"
+          gh api -X PUT "$path" -f branch=profile-art -f message="Refresh contribution calendar" -F "content=@$RUNNER_TEMP/snake.b64" "${args[@]}" --silent
