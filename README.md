@@ -1,4 +1,4 @@
-# Hi, I'm Pushya V Maru
+# Hi, I'm Pusya V Maru
 
 I study Computer Science at KIIT in Bhubaneswar. I build developer tools and explore how much a local language model can do on a personal computer.
 
