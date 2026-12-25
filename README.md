@@ -16,7 +16,7 @@ I like seeing what happens between typing a command and getting a result.
 ```yaml
 based_in: Bhubaneswar, India
 studying: Computer Science at KIIT
-learning: [data structures, algorithms, computer networks]
+learning: [data structures & algorithms, computer networks, web & app development, cloud systems]
 afk_core: [anchoring campus events, running]
 ```
 
